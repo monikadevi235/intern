@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/myicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>My Portfolio</h1>
+  <img src="img/myicon.png" class="profile">
+
+  <nav>
+    <a href="#about" onclick="showSection('About')">About</a>
+    <a href="#projects" onclick="showSection('Projects')">Projects</a>
+    <a href="#contact" onclick="showSection('Contact')">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+
+  <p>
+    I am a third-year Computer Science student with a strong interest in 
+    Machine Learning, Web Development, and Data Visualization.
+  </p>
+
+  <p>
+    I enjoy building practical applications that combine frontend design 
+    with backend logic. My projects include machine learning models, 
+    web-based systems, and interactive user interfaces.
+  </p>
+
+  <p>
+    I am currently improving my skills in full-stack development and 
+    exploring real-world problem solving using AI technologies.
+  </p>
+
+</section>
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Pet Clinic Appointment System</h3>
+      <p>Java Swing application for managing pet records and appointments using MySQL.</p>
+    </div>
+
+    <div class="card">
+      <h3>Plant Shop Management System</h3>
+      <p>Web-based application for displaying products and managing orders.</p>
+    </div>
+
+    <div class="card">
+      <h3>Machine Learning Projects</h3>
+      <p>Includes Decision Tree, SVM spam detection, and Random Forest models.</p>
+    </div>
+
+    <div class="card">
+      <h3>Iris Classifier App</h3>
+      <p>Streamlit-based interactive machine learning classification app.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: mmonikadevi923@gmail.com</p>
+  <p>
+    GitHub:
+    <a href="https://github.com/monikadevi" target="_blank">
+      github.com/monikadevi
+    </a>
+  </p>
+</section>
+
+
+<script src="script.js"></script>
+
+<footer>
+  <p><em>&copy; 2026 Moni</em></p>
+</footer>
+
+</body>
+</html>
